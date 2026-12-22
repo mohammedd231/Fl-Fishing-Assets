@@ -52,3 +52,14 @@ Swimming cutouts (fish/*.png): `king_mackerel`, `redfish`, `mangrove_snapper`, `
 Photo cards: `fish/snook.jpg`, `fish/grouper.jpg`, `fish/permit.jpg`, `fish/pinfish.jpg`,
 `baits/live_shrimp.jpg`, `baits/cut_bait_on_hook.jpg`, `baits/bucktail_jigs_colorful.jpg`, `baits/bucktail_jig_pink_green.jpg`, `baits/jig_lures_set.jpg`, `baits/sand_fleas_group.jpg`, `baits/sand_flea.png` (cutout).
 Only show an image that is truly that species/bait. If a correct image is missing, use a drawn visual (tide/clock/pin/compare/big/hook/checklist) instead.
+
+## Slides days (TikTok photo carousel)
+The daily task alternates: **even** days since 2026-12-11 (Istanbul date) = video (steps above), **odd** days = slides.
+Slides need no voice and no ElevenLabs credits.
+
+1. Same idea pick (`topics.json[(days since 2026-12-11) % len]`) and the same web research. Never invent FWC limits; say "check FWC".
+2. Write `slides.json` (schema at the top of `make_slides.py`): a cover (2 lines, ≤ 18 chars each) and **5 tips**, one tip per slide.
+   Each tip has a `title` (≤ 30 chars), a `body` (≤ 110 chars, one or two short sentences) and either `img` (a real photo of that exact species/bait from `assets/`) or a drawn `icon` (clock, tide, pin, wind, temp, check, cork).
+   App rule: a tip about weather, wind, tides or water temp ends its body with a short line such as "Track tides in the Reel Florida app."
+3. `python3 make_slides.py slides.json out/<slug>/` → `01.jpg … 07.jpg` (1080x1350) + `contact_sheet.png`. Look at the contact sheet and fix any text that is cramped or cut off.
+4. Send every jpg in order, plus caption (same rules as video) and a pinned comment. Remind him to add a trending sound in TikTok when posting.
