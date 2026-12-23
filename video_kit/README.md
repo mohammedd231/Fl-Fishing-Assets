@@ -59,7 +59,11 @@ Slides need no voice and no ElevenLabs credits.
 
 1. Same idea pick (`topics.json[(days since 2026-12-11) % len]`) and the same web research. Never invent FWC limits; say "check FWC".
 2. Write `slides.json` (schema at the top of `make_slides.py`): a cover (2 lines, ≤ 18 chars each) and **5 tips**, one tip per slide.
-   Each tip has a `title` (≤ 30 chars), a `body` (≤ 110 chars, one or two short sentences) and either `img` (a real photo of that exact species/bait from `assets/`) or a drawn `icon` (clock, tide, pin, wind, temp, check, cork).
+   Each tip has a `title` (≤ 30 chars), a `body` (≤ 110 chars, one or two short sentences) and a picture that MATCHES what the slide says (Mohammed's rule, no slide without one):
+   - a bait slide → `img` of that exact bait (`baits/live_shrimp.jpg` …);
+   - any other tip → an `emoji` that fits it (☀️ sunny day, 👀 look for tails, 🎯 cast ahead, 🤫 stay quiet, 🌙 night, 🌊 waves/surf, 🪝 hook, 🎣 rod, 🌬️ wind, 🌡️ water temp, ⏰ time) or a drawn `icon` (clock, tide, pin, wind, temp, check, cork).
+   Never a random or reused photo. The cover names the species and shows its true photo. Don't use `fish/permit.jpg` (it looks like a jack).
+   Set `"cta"`: the ending slide takes turns between `"catch"` ("Caught one? Post your catch in the Reel Florida app") and `"bite"` ("Today's bite score + the best time to fish your spot"). Both show the real app screenshot `assets/app_screen.jpg`. Pick `"catch"` when `(days since 2026-12-11) // 2` is even, else `"bite"`.
    App rule: a tip about weather, wind, tides or water temp ends its body with a short line such as "Track tides in the Reel Florida app."
 3. `python3 make_slides.py slides.json out/<slug>/` → `01.jpg … 07.jpg` (1080x1350) + `contact_sheet.png`. Look at the contact sheet and fix any text that is cramped or cut off.
 4. Send every jpg in order, plus caption (same rules as video) and a pinned comment. Remind him to add a trending sound in TikTok when posting.

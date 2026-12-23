@@ -201,6 +201,38 @@ def icon(img, kind, cy, r=210):
         L([(-90, 0), (-25, 70), (100, -80)], 30)
 
 
+EMOJI_FONT = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
+
+
+def emoji(img, ch, cy, r=210):
+    """A colour emoji in the same white circle as the drawn icons."""
+    d = ImageDraw.Draw(img)
+    cx = W / 2
+    d.ellipse([cx - r - 10, cy - r - 10 + 14, cx + r + 10, cy + r + 10 + 14], fill=(178, 222, 226))
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=WHITE, outline=TEAL, width=14)
+    if not os.path.exists(EMOJI_FONT):
+        raise SystemExit("Noto Color Emoji font missing: use a drawn icon or a photo for this slide instead")
+    t = Image.new("RGBA", (180, 180), (0, 0, 0, 0))
+    ImageDraw.Draw(t).text((90, 90), ch, font=ImageFont.truetype(EMOJI_FONT, 109), embedded_color=True, anchor="mm")
+    t = t.crop(t.getbbox())
+    s = int(r * 1.15)
+    t = t.resize((s, int(s * t.height / t.width)), Image.LANCZOS)
+    img.alpha_composite(t, (int(cx - t.width / 2), int(cy - t.height / 2)))
+
+
+def visual(img, item, cy, r):
+    """Photo, emoji or drawn icon for a slide; every tip must have one that matches it."""
+    if item.get("img"):
+        return False
+    if item.get("emoji"):
+        emoji(img, item["emoji"], cy, r)
+    elif item.get("icon"):
+        icon(img, item["icon"], cy, r)
+    else:
+        raise SystemExit(f"slide '{item.get('title', 'cover')}' has no img, emoji or icon: every slide needs a matching picture")
+    return True
+
+
 # ---------- slides ----------
 def cover(spec, n_tips):
     img = base()
@@ -218,8 +250,8 @@ def cover(spec, n_tips):
     top = y + h1 + h2 + 30
     if c.get("img"):
         photo(img, c["img"], (top + BAND_Y - 20) / 2, 960, min(560, BAND_Y - 60 - top))
-    elif c.get("icon"):
-        icon(img, c["icon"], (top + BAND_Y - 20) / 2, 200)
+    else:
+        visual(img, c, (top + BAND_Y - 20) / 2, 200)
     band(img, True, f"Swipe for {n_tips} tips")
     return img
 
@@ -240,7 +272,7 @@ def tip_slide(spec, i, tip, n):
     if tip.get("img"):
         photo(img, tip["img"], y + vis_h / 2, 900, vis_h)
     else:
-        icon(img, tip.get("icon", "check"), y + vis_h / 2, 190)
+        visual(img, tip, y + vis_h / 2, 190)
     d = ImageDraw.Draw(img)
     y += vis_h + 40
     d.ellipse([W / 2 - badge / 2, y, W / 2 + badge / 2, y + badge], fill=TEAL)
@@ -255,15 +287,24 @@ def tip_slide(spec, i, tip, n):
     return img
 
 
-def cta_slide():
+CTAS = {
+    # Ending slides take turns (Mohammed's rule). Both show the real app screenshot.
+    "catch": ("Caught one?", "Post your catch in the Reel Florida app"),
+    "bite": ("Today's bite score", "+ the best time to fish your spot. Opens in your browser, nothing to download"),
+}
+
+
+def cta_slide(kind="catch"):
+    head, sub = CTAS[kind]
     img = base()
     d = ImageDraw.Draw(img)
-    f = font(BOLD, 92)
-    d.text(((W - d.textlength("Caught one?", font=f)) / 2, 90), "Caught one?", font=f, fill=INK)
-    sf = font(MED, 46)
-    lines = wrap(d, "Post your catch in the Reel Florida app", sf, 980)
-    draw_lines(d, lines, sf, 210, 60, TEAL_D)
-    top = 210 + 60 * len(lines) + 30
+    f = font(BOLD, 92 if len(head) <= 12 else 80)
+    d.text(((W - d.textlength(head, font=f)) / 2, 90), head, font=f, fill=INK)
+    sf = font(MED, 46 if kind == "catch" else 40)
+    lh = 60 if kind == "catch" else 54
+    lines = wrap(d, sub, sf, 980)
+    draw_lines(d, lines, sf, 210, lh, TEAL_D)
+    top = 210 + lh * len(lines) + 30
     scr = rounded(fit(Image.open(os.path.join(AS, "app_screen.jpg")).convert("RGBA"), 700, BAND_Y - top - 190), 40)
     paste_shadow(img, scr, W / 2 - scr.width / 2, top, False)
     d = ImageDraw.Draw(img)
@@ -282,7 +323,7 @@ def main(spec_path, out_dir):
     tips = spec["tips"]
     assert 3 <= len(tips) <= 7, "use 3-7 tips"
     os.makedirs(out_dir, exist_ok=True)
-    slides = [cover(spec, len(tips))] + [tip_slide(spec, i + 1, t, len(tips)) for i, t in enumerate(tips)] + [cta_slide()]
+    slides = [cover(spec, len(tips))] + [tip_slide(spec, i + 1, t, len(tips)) for i, t in enumerate(tips)] + [cta_slide(spec.get("cta", "catch"))]
     paths = []
     for k, s in enumerate(slides, 1):
         p = os.path.join(out_dir, f"{k:02d}.jpg")
