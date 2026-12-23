@@ -1,242 +1,132 @@
 [
  {
-  "idea": "Flounder: slow drag along sandy edges near inlets",
-  "fish": "baits/live_shrimp.jpg"
+  "species": "Mangrove snapper",
+  "fish": "fish/mangrove_snapper.png",
+  "idea": "Mangrove snapper on nearshore reefs: chum, light fluorocarbon, small hook"
  },
  {
-  "idea": "Jetty snook in summer: big live baits on the outgoing tide",
-  "fish": "snook"
+  "species": "Black drum",
+  "fish": "fish/black_drum.png",
+  "idea": "Black drum around bridges and docks: crab or shrimp on the bottom"
  },
  {
-  "idea": "Hook sizes made simple for inshore baits",
-  "fish": "baits/jig_lures_set.jpg"
+  "species": "Cobia",
+  "fish": "fish/cobia.png",
+  "idea": "Cobia: follow rays, buoys and markers, pitch a bucktail or live bait"
  },
  {
-  "idea": "Spoil islands: fish the drop-off edges",
-  "fish": "snook"
+  "species": "Flounder",
+  "fish": "fish/flounder.png",
+  "idea": "Flounder near inlets: drag a mud minnow slowly along sandy edges"
  },
  {
-  "idea": "Kingfish fight: let the first run go, don't touch the drag",
-  "fish": "king_mackerel"
+  "species": "Jack crevalle",
+  "fish": "fish/jack_crevalle.png",
+  "idea": "Jack crevalle: fast topwater, strong drag, hold on"
  },
  {
-  "idea": "Catch pinfish over grass with tiny hooks and shrimp bits",
-  "fish": "pinfish.jpg"
+  "species": "Spanish mackerel",
+  "fish": "fish/spanish_mackerel.png",
+  "idea": "Spanish mackerel from piers and beaches: small spoons, fast retrieve"
  },
  {
-  "idea": "Wading the flats: shuffle your feet for stingrays",
-  "fish": "redfish"
+  "species": "Tripletail",
+  "fish": "fish/tripletail.png",
+  "idea": "Tripletail under crab trap floats and channel markers"
  },
  {
-  "idea": "Kingfish nearshore: find the bait pods in spring and fall",
-  "fish": "king_mackerel"
+  "species": "Sheepshead",
+  "fish": "fish/sheepshead.png",
+  "idea": "Sheepshead on nearshore reefs and wrecks in late winter (spawn)"
  },
  {
-  "idea": "Tarpon: cut mullet on the bottom in the passes",
-  "fish": "baits/cut_bait_on_hook.jpg"
+  "species": "Mahi-mahi",
+  "fish": "fish/mahi.png",
+  "idea": "Mahi on the weedline: look for floating debris and birds"
  },
  {
-  "idea": "Read the surf: find the cuts in the sandbar",
-  "fish": "pompano"
+  "species": "Bonefish",
+  "fish": "fish/bonefish.png",
+  "idea": "Bonefish in the Keys: shrimp, stay quiet, lead the fish"
  },
  {
-  "idea": "Sight-fishing reds: polarized glasses, sun at your back",
-  "fish": "redfish"
+  "species": "Snook",
+  "fish": "fish/snook.jpg",
+  "idea": "Snook on mangrove points: cast to the down-current side (check FWC season)"
  },
  {
-  "idea": "Cast net basics: chum pilchards up, then throw",
-  "fish": "baits/cut_bait_on_hook.jpg"
+  "species": "Pompano",
+  "fish": "fish/pompano.png",
+  "idea": "Pompano in the surf: sand fleas in the first trough"
  },
  {
-  "idea": "Free-line a live shrimp: no weight, let it drift",
-  "fish": "baits/live_shrimp.jpg"
+  "species": "King mackerel",
+  "fish": "fish/king_mackerel.png",
+  "idea": "Kingfish: slow-troll live bait on a stinger rig"
  },
  {
-  "idea": "Jetty snapper on the outgoing tide",
-  "fish": "mangrove_snapper"
+  "species": "Tarpon",
+  "fish": "fish/tarpon.png",
+  "idea": "Tarpon in the passes: live crabs or mullet on the tide"
  },
  {
-  "idea": "Braid vs mono for Florida inshore",
-  "fish": "baits/jig_lures_set.jpg"
+  "species": "Gag grouper",
+  "fish": "fish/grouper.jpg",
+  "idea": "Grouper on shallow rocks: live pinfish, pull hard (check FWC season)"
  },
  {
-  "idea": "Dock snapper: small shrimp pieces, no weight",
-  "fish": "mangrove_snapper"
+  "species": "Spotted seatrout",
+  "fish": "fish/spotted_seatrout.png",
+  "idea": "Speckled trout under dock lights at night"
  },
  {
-  "idea": "Paddle tail soft plastics: rig weedless and slow roll",
-  "fish": "baits/jig_lures_set.jpg"
+  "species": "Redfish",
+  "fish": "fish/redfish.png",
+  "idea": "Redfish on oyster bars on the falling tide"
  },
  {
-  "idea": "Whiting from the surf: small hooks, sand fleas or shrimp",
-  "fish": "sand_flea"
+  "species": "Yellowtail snapper",
+  "fish": "fish/yellowtail_snapper.png",
+  "idea": "Yellowtail snapper on the reef: chum slick and a light free-lined bait"
  },
  {
-  "idea": "Kayak fishing: anchor pin, stealth, safety flag",
-  "fish": "snook"
+  "species": "Whiting",
+  "fish": "fish/whiting.png",
+  "idea": "Whiting from the surf: small hooks, sand fleas or shrimp"
  },
  {
-  "idea": "Pompano on the flats: watch boat wakes for skipping fish",
-  "fish": "pompano"
+  "species": "Permit",
+  "fish": "fish/permit.png",
+  "idea": "Permit on offshore wrecks and Keys flats: live crabs"
  },
  {
-  "idea": "When a snook jumps: rod tip down, keep steady pressure",
-  "fish": "snook"
+  "species": "Greater amberjack",
+  "fish": "fish/greater_amberjack.png",
+  "idea": "Amberjack on wrecks: big live bait and a strong back (check FWC season)"
  },
  {
-  "idea": "Braid to leader: FG knot vs double uni",
-  "fish": "baits/jig_lures_set.jpg"
+  "species": "Bluefish",
+  "fish": "fish/bluefish.png",
+  "idea": "Bluefish blitzes in the surf: metal spoons and a wire leader"
  },
  {
-  "idea": "Summer beach snook: walk the surf line at dawn",
-  "fish": "snook"
+  "species": "Blackfin tuna",
+  "fish": "fish/blackfin_tuna.png",
+  "idea": "Blackfin tuna: chunking and live bait behind shrimp boats"
  },
  {
-  "idea": "Sheepshead spawn: nearshore reefs and wrecks in late winter",
-  "fish": "sheepshead"
+  "species": "Ladyfish",
+  "fish": "fish/ladyfish.png",
+  "idea": "Ladyfish: small jigs at night under bridge lights, great cut bait later"
  },
  {
-  "idea": "Backcountry creek mouths on the falling tide",
-  "fish": "redfish"
+  "species": "Sailfish",
+  "fish": "fish/sailfish.png",
+  "idea": "Sailfish off southeast Florida: kite fishing with live baits"
  },
  {
-  "idea": "Night shrimping with a dip net and light (check FWC rules)",
-  "fish": "baits/live_shrimp.jpg"
- },
- {
-  "idea": "Winter crappie (specks): small jigs around brush piles",
-  "fish": "baits/jig_lures_set.jpg"
- },
- {
-  "idea": "Barometric pressure and the bite",
-  "fish": "redfish"
- },
- {
-  "idea": "Sheepshead rig: short leader, small strong hook, light split shot",
-  "fish": "sheepshead"
- },
- {
-  "idea": "Free-lined live pilchards into the mangroves",
-  "fish": "snook"
- },
- {
-  "idea": "Bridge fender snapper: drop straight down on a knocker rig",
-  "fish": "mangrove_snapper"
- },
- {
-  "idea": "Seawall canals: cast parallel to the wall",
-  "fish": "redfish"
- },
- {
-  "idea": "Sheepshead ID: convict stripes and human-like teeth",
-  "fish": "sheepshead"
- },
- {
-  "idea": "Topwater at dawn: the walk-the-dog retrieve",
-  "fish": "baits/jig_lures_set.jpg"
- },
- {
-  "idea": "Release grouper right: descending devices and venting (check FWC rules)",
-  "fish": "grouper.jpg"
- },
- {
-  "idea": "Pompano vs permit: how to tell them apart",
-  "fish": "pompano"
- },
- {
-  "idea": "Strong wind blowing water off the flats: fish the deeper edges",
-  "fish": "redfish"
- },
- {
-  "idea": "Black drum on bridges: shrimp or crab on the bottom",
-  "fish": "baits/live_shrimp.jpg"
- },
- {
-  "idea": "Gold spoon for redfish: why it works and how to reel it",
-  "fish": "redfish"
- },
- {
-  "idea": "Snook on mangrove points: cast to the down-current side",
-  "fish": "snook"
- },
- {
-  "idea": "Mahi on the weedline: look for floating debris",
-  "fish": "baits/jig_lures_set.jpg"
- },
- {
-  "idea": "Fall mullet run: big fish follow the mullet schools",
-  "fish": "snook"
- },
- {
-  "idea": "Summer storms: watch the radar and get off the water early",
-  "fish": "king_mackerel"
- },
- {
-  "idea": "Permit on offshore wrecks in spring",
-  "fish": "permit.jpg"
- },
- {
-  "idea": "Polarized lenses: amber vs gray vs blue mirror",
-  "fish": "baits/jig_lures_set.jpg"
- },
- {
-  "idea": "Fresh cut bait: how to cut chunks and strips",
-  "fish": "baits/cut_bait_on_hook.jpg"
- },
- {
-  "idea": "Oyster bars: fish the edges on the falling tide",
-  "fish": "redfish"
- },
- {
-  "idea": "Largemouth bass in Florida lakes: plastic worms along grass lines",
-  "fish": "baits/jig_lures_set.jpg"
- },
- {
-  "idea": "Speckled trout under dock lights at night",
-  "fish": "baits/live_shrimp.jpg"
- },
- {
-  "idea": "Fall redfish schools: look for pushing water and a copper glow",
-  "fish": "redfish"
- },
- {
-  "idea": "Cobia: follow rays and buoys, pitch a bucktail",
-  "fish": "baits/bucktail_jigs_colorful.jpg"
- },
- {
-  "idea": "Jig colors: natural in clear water, bright in stained water",
-  "fish": "baits/bucktail_jig_pink_green.jpg"
- },
- {
-  "idea": "Bonefish in the Keys: shrimp, stay quiet, lead the fish",
-  "fish": "baits/live_shrimp.jpg"
- },
- {
-  "idea": "Jack crevalle: fast topwater and a strong drag",
-  "fish": "baits/jig_lures_set.jpg"
- },
- {
-  "idea": "Gag grouper on shallow rocks in winter (check FWC season)",
-  "fish": "grouper.jpg"
- },
- {
-  "idea": "Tripletail around crab trap floats and channel markers",
-  "fish": "baits/live_shrimp.jpg"
- },
- {
-  "idea": "Spanish mackerel from piers: small spoons, fast retrieve",
-  "fish": "baits/jig_lures_set.jpg"
- },
- {
-  "idea": "Fishing the swash zone: fish feed right at your feet",
-  "fish": "sand_flea"
- },
- {
-  "idea": "Speckled trout: sandy potholes on the grass flats",
-  "fish": "baits/live_shrimp.jpg"
- },
- {
-  "idea": "Water temp: where fish go when it drops below 60",
-  "fish": "snook"
+  "species": "Wahoo",
+  "fish": "fish/wahoo.png",
+  "idea": "Wahoo: high-speed trolling along the drop-off"
  }
 ]
