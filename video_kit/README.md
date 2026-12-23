@@ -6,9 +6,9 @@ The CTA voice is pre-recorded in `assets/cta_voice.mp3` ("Save this post and fol
 **No music.** Sound effects only (already mixed quietly by the script).
 
 ## Daily steps
-1. Pick today's species: `topics.json[(days since 2026-12-24) % len]` (Istanbul date). Each entry has a `species`, an `idea` and the `fish` photo for the hook.
-   **No-repeat rule (Mohammed's):** a fish species is never posted again until 10 different species have been posted after it. The list holds 26 different species in a fixed order, so following it keeps that rule. Never swap in another species that is already in the list nearby.
-   If that species' photo is missing from `assets/`, skip forward to the next species in the list whose photo exists, post that one, and tell Mohammed which photo is missing so he can add it.
+1. Pick today's species from `schedule.json`: the entry whose `date` is today's Istanbul date. It has the `species`, an `idea` and the `fish` photo.
+   The schedule only lists fish that are in season in Florida that month, and no species repeats until 10 others have been posted after it (Mohammed's rules). Never swap the fish.
+   If today's date isn't in `schedule.json` (it runs to 2027-03-31), use `topics.json`, pick a species that is in season this month in Florida, and tell Mohammed the schedule needs extending.
 2. Web-search the idea to get **accurate** Florida facts (baits, tides, seasons, FWC rules). Never invent regulations; if a tip involves size/bag limits, say "check FWC" instead of numbers.
 3. Write `spec.json` (schema below). Keep it short and punchy:
    - hook: 2 short lines (top white, bottom coral), ≤ 22 characters each.
@@ -59,7 +59,7 @@ Only show an image that is truly that species/bait. If a correct image is missin
 The daily task alternates: **even** days since 2026-12-11 (Istanbul date) = video (steps above), **odd** days = slides.
 Slides need no voice and no ElevenLabs credits.
 
-1. Same species pick (`topics.json[(days since 2026-12-24) % len]`, same no-repeat and missing-photo rules) and the same web research. Never invent FWC limits; say "check FWC".
+1. Same species pick (today's entry in `schedule.json`) and the same web research. Never invent FWC limits; say "check FWC".
 2. Write `slides.json` (schema at the top of `make_slides.py`): a cover (2 lines, ≤ 18 chars each) and **5 tips**, one tip per slide.
    Each tip has a `title` (≤ 30 chars), a `body` (≤ 110 chars, one or two short sentences) and a picture that MATCHES what the slide says (Mohammed's rule, no slide without one):
    - a bait slide → `img` of that exact bait (`baits/live_shrimp.jpg` …);

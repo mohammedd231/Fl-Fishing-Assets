@@ -1,0 +1,590 @@
+[
+ {
+  "date": "2026-12-24",
+  "species": "Wahoo",
+  "fish": "fish/wahoo.png",
+  "idea": "Winter wahoo off the Keys and southeast Florida: high-speed trolling along the drop-off, wire leader"
+ },
+ {
+  "date": "2026-12-25",
+  "species": "Yellowtail snapper",
+  "fish": "fish/yellowtail_snapper.png",
+  "idea": "Yellowtail snapper on the reef: chum slick and a light free-lined bait"
+ },
+ {
+  "date": "2026-12-26",
+  "species": "Blackfin tuna",
+  "fish": "fish/blackfin_tuna.png",
+  "idea": "Blackfin tuna on the Keys humps: chunking and live bait"
+ },
+ {
+  "date": "2026-12-27",
+  "species": "Jack crevalle",
+  "fish": "fish/jack_crevalle.png",
+  "idea": "Jack crevalle: fast topwater, strong drag, hold on"
+ },
+ {
+  "date": "2026-12-28",
+  "species": "Black drum",
+  "fish": "fish/black_drum.png",
+  "idea": "Black drum around bridges and docks: crab or shrimp on the bottom"
+ },
+ {
+  "date": "2026-12-29",
+  "species": "Bluefish",
+  "fish": "fish/bluefish.png",
+  "idea": "Bluefish blitzes in the surf: metal spoons and a wire leader"
+ },
+ {
+  "date": "2026-12-30",
+  "species": "Whiting",
+  "fish": "fish/whiting.png",
+  "idea": "Whiting from the surf: small hooks, sand fleas or shrimp"
+ },
+ {
+  "date": "2026-12-31",
+  "species": "Ladyfish",
+  "fish": "fish/ladyfish.png",
+  "idea": "Ladyfish: small jigs at night under bridge lights, great cut bait later"
+ },
+ {
+  "date": "2027-01-01",
+  "species": "Cobia",
+  "fish": "fish/cobia.png",
+  "idea": "Cobia: follow rays, buoys and markers, pitch a bucktail or live bait"
+ },
+ {
+  "date": "2027-01-02",
+  "species": "Spanish mackerel",
+  "fish": "fish/spanish_mackerel.png",
+  "idea": "Spanish mackerel from piers and beaches: small spoons, fast retrieve"
+ },
+ {
+  "date": "2027-01-03",
+  "species": "Flounder",
+  "fish": "fish/flounder.png",
+  "idea": "Flounder near inlets: drag a mud minnow slowly along sandy edges"
+ },
+ {
+  "date": "2027-01-04",
+  "species": "King mackerel",
+  "fish": "fish/king_mackerel.png",
+  "idea": "Kingfish: slow-troll live bait on a stinger rig"
+ },
+ {
+  "date": "2027-01-05",
+  "species": "Pompano",
+  "fish": "fish/pompano.png",
+  "idea": "Pompano in the surf: sand fleas in the first trough"
+ },
+ {
+  "date": "2027-01-06",
+  "species": "Spotted seatrout",
+  "fish": "fish/spotted_seatrout.png",
+  "idea": "Speckled trout under dock lights at night"
+ },
+ {
+  "date": "2027-01-07",
+  "species": "Sheepshead",
+  "fish": "fish/sheepshead.png",
+  "idea": "Sheepshead on nearshore reefs and wrecks in late winter (spawn)"
+ },
+ {
+  "date": "2027-01-08",
+  "species": "Mangrove snapper",
+  "fish": "fish/mangrove_snapper.png",
+  "idea": "Mangrove snapper on nearshore reefs: chum, light fluorocarbon, small hook"
+ },
+ {
+  "date": "2027-01-09",
+  "species": "Redfish",
+  "fish": "fish/redfish.png",
+  "idea": "Redfish on oyster bars on the falling tide"
+ },
+ {
+  "date": "2027-01-10",
+  "species": "Sailfish",
+  "fish": "fish/sailfish.png",
+  "idea": "Winter sailfish after a cold front: kite fishing with live goggle-eyes"
+ },
+ {
+  "date": "2027-01-11",
+  "species": "Wahoo",
+  "fish": "fish/wahoo.png",
+  "idea": "Winter wahoo off the Keys and southeast Florida: high-speed trolling along the drop-off, wire leader"
+ },
+ {
+  "date": "2027-01-12",
+  "species": "Yellowtail snapper",
+  "fish": "fish/yellowtail_snapper.png",
+  "idea": "Yellowtail snapper on the reef: chum slick and a light free-lined bait"
+ },
+ {
+  "date": "2027-01-13",
+  "species": "Blackfin tuna",
+  "fish": "fish/blackfin_tuna.png",
+  "idea": "Blackfin tuna on the Keys humps: chunking and live bait"
+ },
+ {
+  "date": "2027-01-14",
+  "species": "Jack crevalle",
+  "fish": "fish/jack_crevalle.png",
+  "idea": "Jack crevalle: fast topwater, strong drag, hold on"
+ },
+ {
+  "date": "2027-01-15",
+  "species": "Black drum",
+  "fish": "fish/black_drum.png",
+  "idea": "Black drum around bridges and docks: crab or shrimp on the bottom"
+ },
+ {
+  "date": "2027-01-16",
+  "species": "Bluefish",
+  "fish": "fish/bluefish.png",
+  "idea": "Bluefish blitzes in the surf: metal spoons and a wire leader"
+ },
+ {
+  "date": "2027-01-17",
+  "species": "Whiting",
+  "fish": "fish/whiting.png",
+  "idea": "Whiting from the surf: small hooks, sand fleas or shrimp"
+ },
+ {
+  "date": "2027-01-18",
+  "species": "Ladyfish",
+  "fish": "fish/ladyfish.png",
+  "idea": "Ladyfish: small jigs at night under bridge lights, great cut bait later"
+ },
+ {
+  "date": "2027-01-19",
+  "species": "Cobia",
+  "fish": "fish/cobia.png",
+  "idea": "Cobia: follow rays, buoys and markers, pitch a bucktail or live bait"
+ },
+ {
+  "date": "2027-01-20",
+  "species": "Spanish mackerel",
+  "fish": "fish/spanish_mackerel.png",
+  "idea": "Spanish mackerel from piers and beaches: small spoons, fast retrieve"
+ },
+ {
+  "date": "2027-01-21",
+  "species": "Flounder",
+  "fish": "fish/flounder.png",
+  "idea": "Flounder near inlets: drag a mud minnow slowly along sandy edges"
+ },
+ {
+  "date": "2027-01-22",
+  "species": "King mackerel",
+  "fish": "fish/king_mackerel.png",
+  "idea": "Kingfish: slow-troll live bait on a stinger rig"
+ },
+ {
+  "date": "2027-01-23",
+  "species": "Pompano",
+  "fish": "fish/pompano.png",
+  "idea": "Pompano in the surf: sand fleas in the first trough"
+ },
+ {
+  "date": "2027-01-24",
+  "species": "Spotted seatrout",
+  "fish": "fish/spotted_seatrout.png",
+  "idea": "Speckled trout under dock lights at night"
+ },
+ {
+  "date": "2027-01-25",
+  "species": "Sheepshead",
+  "fish": "fish/sheepshead.png",
+  "idea": "Sheepshead on nearshore reefs and wrecks in late winter (spawn)"
+ },
+ {
+  "date": "2027-01-26",
+  "species": "Mangrove snapper",
+  "fish": "fish/mangrove_snapper.png",
+  "idea": "Mangrove snapper on nearshore reefs: chum, light fluorocarbon, small hook"
+ },
+ {
+  "date": "2027-01-27",
+  "species": "Redfish",
+  "fish": "fish/redfish.png",
+  "idea": "Redfish on oyster bars on the falling tide"
+ },
+ {
+  "date": "2027-01-28",
+  "species": "Sailfish",
+  "fish": "fish/sailfish.png",
+  "idea": "Winter sailfish after a cold front: kite fishing with live goggle-eyes"
+ },
+ {
+  "date": "2027-01-29",
+  "species": "Wahoo",
+  "fish": "fish/wahoo.png",
+  "idea": "Winter wahoo off the Keys and southeast Florida: high-speed trolling along the drop-off, wire leader"
+ },
+ {
+  "date": "2027-01-30",
+  "species": "Yellowtail snapper",
+  "fish": "fish/yellowtail_snapper.png",
+  "idea": "Yellowtail snapper on the reef: chum slick and a light free-lined bait"
+ },
+ {
+  "date": "2027-01-31",
+  "species": "Blackfin tuna",
+  "fish": "fish/blackfin_tuna.png",
+  "idea": "Blackfin tuna on the Keys humps: chunking and live bait"
+ },
+ {
+  "date": "2027-02-01",
+  "species": "Permit",
+  "fish": "fish/permit.png",
+  "idea": "Permit on offshore wrecks and Keys flats: live crabs"
+ },
+ {
+  "date": "2027-02-02",
+  "species": "Jack crevalle",
+  "fish": "fish/jack_crevalle.png",
+  "idea": "Jack crevalle: fast topwater, strong drag, hold on"
+ },
+ {
+  "date": "2027-02-03",
+  "species": "Black drum",
+  "fish": "fish/black_drum.png",
+  "idea": "Black drum around bridges and docks: crab or shrimp on the bottom"
+ },
+ {
+  "date": "2027-02-04",
+  "species": "Bluefish",
+  "fish": "fish/bluefish.png",
+  "idea": "Bluefish blitzes in the surf: metal spoons and a wire leader"
+ },
+ {
+  "date": "2027-02-05",
+  "species": "Whiting",
+  "fish": "fish/whiting.png",
+  "idea": "Whiting from the surf: small hooks, sand fleas or shrimp"
+ },
+ {
+  "date": "2027-02-06",
+  "species": "Ladyfish",
+  "fish": "fish/ladyfish.png",
+  "idea": "Ladyfish: small jigs at night under bridge lights, great cut bait later"
+ },
+ {
+  "date": "2027-02-07",
+  "species": "Cobia",
+  "fish": "fish/cobia.png",
+  "idea": "Cobia: follow rays, buoys and markers, pitch a bucktail or live bait"
+ },
+ {
+  "date": "2027-02-08",
+  "species": "Spanish mackerel",
+  "fish": "fish/spanish_mackerel.png",
+  "idea": "Spanish mackerel from piers and beaches: small spoons, fast retrieve"
+ },
+ {
+  "date": "2027-02-09",
+  "species": "Flounder",
+  "fish": "fish/flounder.png",
+  "idea": "Flounder near inlets: drag a mud minnow slowly along sandy edges"
+ },
+ {
+  "date": "2027-02-10",
+  "species": "King mackerel",
+  "fish": "fish/king_mackerel.png",
+  "idea": "Kingfish: slow-troll live bait on a stinger rig"
+ },
+ {
+  "date": "2027-02-11",
+  "species": "Pompano",
+  "fish": "fish/pompano.png",
+  "idea": "Pompano in the surf: sand fleas in the first trough"
+ },
+ {
+  "date": "2027-02-12",
+  "species": "Spotted seatrout",
+  "fish": "fish/spotted_seatrout.png",
+  "idea": "Speckled trout under dock lights at night"
+ },
+ {
+  "date": "2027-02-13",
+  "species": "Sheepshead",
+  "fish": "fish/sheepshead.png",
+  "idea": "Sheepshead on nearshore reefs and wrecks in late winter (spawn)"
+ },
+ {
+  "date": "2027-02-14",
+  "species": "Mangrove snapper",
+  "fish": "fish/mangrove_snapper.png",
+  "idea": "Mangrove snapper on nearshore reefs: chum, light fluorocarbon, small hook"
+ },
+ {
+  "date": "2027-02-15",
+  "species": "Redfish",
+  "fish": "fish/redfish.png",
+  "idea": "Redfish on oyster bars on the falling tide"
+ },
+ {
+  "date": "2027-02-16",
+  "species": "Sailfish",
+  "fish": "fish/sailfish.png",
+  "idea": "Winter sailfish after a cold front: kite fishing with live goggle-eyes"
+ },
+ {
+  "date": "2027-02-17",
+  "species": "Wahoo",
+  "fish": "fish/wahoo.png",
+  "idea": "Winter wahoo off the Keys and southeast Florida: high-speed trolling along the drop-off, wire leader"
+ },
+ {
+  "date": "2027-02-18",
+  "species": "Yellowtail snapper",
+  "fish": "fish/yellowtail_snapper.png",
+  "idea": "Yellowtail snapper on the reef: chum slick and a light free-lined bait"
+ },
+ {
+  "date": "2027-02-19",
+  "species": "Blackfin tuna",
+  "fish": "fish/blackfin_tuna.png",
+  "idea": "Blackfin tuna on the Keys humps: chunking and live bait"
+ },
+ {
+  "date": "2027-02-20",
+  "species": "Permit",
+  "fish": "fish/permit.png",
+  "idea": "Permit on offshore wrecks and Keys flats: live crabs"
+ },
+ {
+  "date": "2027-02-21",
+  "species": "Jack crevalle",
+  "fish": "fish/jack_crevalle.png",
+  "idea": "Jack crevalle: fast topwater, strong drag, hold on"
+ },
+ {
+  "date": "2027-02-22",
+  "species": "Black drum",
+  "fish": "fish/black_drum.png",
+  "idea": "Black drum around bridges and docks: crab or shrimp on the bottom"
+ },
+ {
+  "date": "2027-02-23",
+  "species": "Bluefish",
+  "fish": "fish/bluefish.png",
+  "idea": "Bluefish blitzes in the surf: metal spoons and a wire leader"
+ },
+ {
+  "date": "2027-02-24",
+  "species": "Whiting",
+  "fish": "fish/whiting.png",
+  "idea": "Whiting from the surf: small hooks, sand fleas or shrimp"
+ },
+ {
+  "date": "2027-02-25",
+  "species": "Ladyfish",
+  "fish": "fish/ladyfish.png",
+  "idea": "Ladyfish: small jigs at night under bridge lights, great cut bait later"
+ },
+ {
+  "date": "2027-02-26",
+  "species": "Cobia",
+  "fish": "fish/cobia.png",
+  "idea": "Cobia: follow rays, buoys and markers, pitch a bucktail or live bait"
+ },
+ {
+  "date": "2027-02-27",
+  "species": "Spanish mackerel",
+  "fish": "fish/spanish_mackerel.png",
+  "idea": "Spanish mackerel from piers and beaches: small spoons, fast retrieve"
+ },
+ {
+  "date": "2027-02-28",
+  "species": "Flounder",
+  "fish": "fish/flounder.png",
+  "idea": "Flounder near inlets: drag a mud minnow slowly along sandy edges"
+ },
+ {
+  "date": "2027-03-01",
+  "species": "Tripletail",
+  "fish": "fish/tripletail.png",
+  "idea": "Tripletail under crab trap floats and channel markers"
+ },
+ {
+  "date": "2027-03-02",
+  "species": "Bonefish",
+  "fish": "fish/bonefish.png",
+  "idea": "Bonefish in the Keys: shrimp, stay quiet, lead the fish"
+ },
+ {
+  "date": "2027-03-03",
+  "species": "Snook",
+  "fish": "fish/snook.jpg",
+  "idea": "Snook on mangrove points: cast to the down-current side (check FWC season)"
+ },
+ {
+  "date": "2027-03-04",
+  "species": "King mackerel",
+  "fish": "fish/king_mackerel.png",
+  "idea": "Kingfish: slow-troll live bait on a stinger rig"
+ },
+ {
+  "date": "2027-03-05",
+  "species": "Pompano",
+  "fish": "fish/pompano.png",
+  "idea": "Pompano in the surf: sand fleas in the first trough"
+ },
+ {
+  "date": "2027-03-06",
+  "species": "Spotted seatrout",
+  "fish": "fish/spotted_seatrout.png",
+  "idea": "Speckled trout under dock lights at night"
+ },
+ {
+  "date": "2027-03-07",
+  "species": "Sheepshead",
+  "fish": "fish/sheepshead.png",
+  "idea": "Sheepshead on nearshore reefs and wrecks in late winter (spawn)"
+ },
+ {
+  "date": "2027-03-08",
+  "species": "Mangrove snapper",
+  "fish": "fish/mangrove_snapper.png",
+  "idea": "Mangrove snapper on nearshore reefs: chum, light fluorocarbon, small hook"
+ },
+ {
+  "date": "2027-03-09",
+  "species": "Redfish",
+  "fish": "fish/redfish.png",
+  "idea": "Redfish on oyster bars on the falling tide"
+ },
+ {
+  "date": "2027-03-10",
+  "species": "Sailfish",
+  "fish": "fish/sailfish.png",
+  "idea": "Winter sailfish after a cold front: kite fishing with live goggle-eyes"
+ },
+ {
+  "date": "2027-03-11",
+  "species": "Wahoo",
+  "fish": "fish/wahoo.png",
+  "idea": "Winter wahoo off the Keys and southeast Florida: high-speed trolling along the drop-off, wire leader"
+ },
+ {
+  "date": "2027-03-12",
+  "species": "Yellowtail snapper",
+  "fish": "fish/yellowtail_snapper.png",
+  "idea": "Yellowtail snapper on the reef: chum slick and a light free-lined bait"
+ },
+ {
+  "date": "2027-03-13",
+  "species": "Blackfin tuna",
+  "fish": "fish/blackfin_tuna.png",
+  "idea": "Blackfin tuna on the Keys humps: chunking and live bait"
+ },
+ {
+  "date": "2027-03-14",
+  "species": "Permit",
+  "fish": "fish/permit.png",
+  "idea": "Permit on offshore wrecks and Keys flats: live crabs"
+ },
+ {
+  "date": "2027-03-15",
+  "species": "Jack crevalle",
+  "fish": "fish/jack_crevalle.png",
+  "idea": "Jack crevalle: fast topwater, strong drag, hold on"
+ },
+ {
+  "date": "2027-03-16",
+  "species": "Black drum",
+  "fish": "fish/black_drum.png",
+  "idea": "Black drum around bridges and docks: crab or shrimp on the bottom"
+ },
+ {
+  "date": "2027-03-17",
+  "species": "Bluefish",
+  "fish": "fish/bluefish.png",
+  "idea": "Bluefish blitzes in the surf: metal spoons and a wire leader"
+ },
+ {
+  "date": "2027-03-18",
+  "species": "Whiting",
+  "fish": "fish/whiting.png",
+  "idea": "Whiting from the surf: small hooks, sand fleas or shrimp"
+ },
+ {
+  "date": "2027-03-19",
+  "species": "Cobia",
+  "fish": "fish/cobia.png",
+  "idea": "Cobia: follow rays, buoys and markers, pitch a bucktail or live bait"
+ },
+ {
+  "date": "2027-03-20",
+  "species": "Spanish mackerel",
+  "fish": "fish/spanish_mackerel.png",
+  "idea": "Spanish mackerel from piers and beaches: small spoons, fast retrieve"
+ },
+ {
+  "date": "2027-03-21",
+  "species": "Flounder",
+  "fish": "fish/flounder.png",
+  "idea": "Flounder near inlets: drag a mud minnow slowly along sandy edges"
+ },
+ {
+  "date": "2027-03-22",
+  "species": "Tripletail",
+  "fish": "fish/tripletail.png",
+  "idea": "Tripletail under crab trap floats and channel markers"
+ },
+ {
+  "date": "2027-03-23",
+  "species": "Bonefish",
+  "fish": "fish/bonefish.png",
+  "idea": "Bonefish in the Keys: shrimp, stay quiet, lead the fish"
+ },
+ {
+  "date": "2027-03-24",
+  "species": "Snook",
+  "fish": "fish/snook.jpg",
+  "idea": "Snook on mangrove points: cast to the down-current side (check FWC season)"
+ },
+ {
+  "date": "2027-03-25",
+  "species": "King mackerel",
+  "fish": "fish/king_mackerel.png",
+  "idea": "Kingfish: slow-troll live bait on a stinger rig"
+ },
+ {
+  "date": "2027-03-26",
+  "species": "Pompano",
+  "fish": "fish/pompano.png",
+  "idea": "Pompano in the surf: sand fleas in the first trough"
+ },
+ {
+  "date": "2027-03-27",
+  "species": "Spotted seatrout",
+  "fish": "fish/spotted_seatrout.png",
+  "idea": "Speckled trout under dock lights at night"
+ },
+ {
+  "date": "2027-03-28",
+  "species": "Sheepshead",
+  "fish": "fish/sheepshead.png",
+  "idea": "Sheepshead on nearshore reefs and wrecks in late winter (spawn)"
+ },
+ {
+  "date": "2027-03-29",
+  "species": "Mangrove snapper",
+  "fish": "fish/mangrove_snapper.png",
+  "idea": "Mangrove snapper on nearshore reefs: chum, light fluorocarbon, small hook"
+ },
+ {
+  "date": "2027-03-30",
+  "species": "Redfish",
+  "fish": "fish/redfish.png",
+  "idea": "Redfish on oyster bars on the falling tide"
+ },
+ {
+  "date": "2027-03-31",
+  "species": "Sailfish",
+  "fish": "fish/sailfish.png",
+  "idea": "Winter sailfish after a cold front: kite fishing with live goggle-eyes"
+ }
+]
