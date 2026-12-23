@@ -305,7 +305,7 @@ def cta_slide(kind="catch"):
     lines = wrap(d, sub, sf, 980)
     draw_lines(d, lines, sf, 210, lh, TEAL_D)
     top = 210 + lh * len(lines) + 30
-    scr = rounded(fit(Image.open(os.path.join(AS, "app_screen.jpg")).convert("RGBA"), 700, BAND_Y - top - 190), 40)
+    scr = rounded(fit(Image.open(os.path.join(AS, "app_screen.jpg")).convert("RGBA"), 700, BAND_Y - top - 250), 40)
     paste_shadow(img, scr, W / 2 - scr.width / 2, top, False)
     d = ImageDraw.Draw(img)
     by = top + scr.height + 30
@@ -314,6 +314,9 @@ def cta_slide(kind="catch"):
     tw = d.textlength(t, font=bf)
     d.rounded_rectangle([W / 2 - tw / 2 - 70, by, W / 2 + tw / 2 + 70, by + 110], radius=55, fill=TEAL)
     d.text((W / 2 - tw / 2, by + 22), t, font=bf, fill=WHITE)
+    ff = font(BOLD, 44)
+    fl = "Follow for more tips"
+    d.text(((W - d.textlength(fl, font=ff)) / 2, by + 128), fl, font=ff, fill=TEAL_D)
     band(img, False)
     return img
 
