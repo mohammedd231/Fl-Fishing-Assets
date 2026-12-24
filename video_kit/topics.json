@@ -86,7 +86,7 @@
  },
  {
   "species": "Snook",
-  "fish": "fish/snook.jpg",
+  "fish": "fish/snook.png",
   "idea": "Snook on mangrove points: cast to the down-current side (check FWC season)"
  },
  {
@@ -101,7 +101,7 @@
  },
  {
   "species": "Gag grouper",
-  "fish": "fish/grouper.jpg",
+  "fish": "fish/gag_grouper.png",
   "idea": "Grouper on shallow rocks: live pinfish, pull hard (check FWC season)"
  },
  {
